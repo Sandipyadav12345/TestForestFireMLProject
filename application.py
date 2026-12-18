@@ -13,7 +13,7 @@ standard_scaler=pickle.load(open('models/scaler.pkl','rb'))
 
 
 @app.route("/")
-def index():
+def home():
     return render_template('home.html')
 
 @app.route('/predictdata',methods=['GET','POST'])
